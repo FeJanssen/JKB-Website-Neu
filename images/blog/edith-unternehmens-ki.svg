@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="Was ist EDITH? Claude als Unternehmens-KI – angepasst an Ihre Systeme">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#241812"/><stop offset="1" stop-color="#4A2A1D"/></linearGradient>
+<radialGradient id="r" cx=".5" cy=".4" r=".55"><stop offset="0" stop-color="#D97757" stop-opacity=".55"/><stop offset="1" stop-color="#D97757" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="600" fill="url(#g)"/><rect width="1200" height="600" fill="url(#r)"/>
+<g transform="translate(600 175) scale(.6) translate(-930 -300)"><circle cx="930" cy="300" r="150" fill="none" stroke="#ECAE8F" stroke-opacity=".35" stroke-width="2"/><circle cx="930" cy="300" r="90" fill="none" stroke="#ECAE8F" stroke-opacity=".5" stroke-width="2"/><circle cx="930" cy="300" r="34" fill="#D97757"/><circle cx="1080" cy="300" r="12" fill="#ECAE8F"/><circle cx="780" cy="300" r="12" fill="#ECAE8F"/><circle cx="930" cy="450" r="12" fill="#ECAE8F"/><circle cx="930" cy="150" r="12" fill="#ECAE8F"/><circle cx="1036" cy="406" r="12" fill="#ECAE8F"/><circle cx="824" cy="194" r="12" fill="#ECAE8F"/></g>
+<text x="600" y="385" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#FBF6F3">ED<tspan fill="#D97757">ITH</tspan></text>
+<text x="600" y="445" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#ECAE8F">Unternehmens-KI</text>
+<text x="600" y="505" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#FBF6F3" fill-opacity=".55">JKB Software · Blog</text>
+</svg>

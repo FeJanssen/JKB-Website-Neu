@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="KI im Unternehmen einführen: In vier Schritten zur eigenen Unternehmens-KI">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#241812"/><stop offset="1" stop-color="#4A2A1D"/></linearGradient>
+<radialGradient id="r" cx=".5" cy=".4" r=".55"><stop offset="0" stop-color="#D97757" stop-opacity=".55"/><stop offset="1" stop-color="#D97757" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="600" fill="url(#g)"/><rect width="1200" height="600" fill="url(#r)"/>
+<g transform="translate(600 175) scale(.6) translate(-930 -300)"><circle cx="800" cy="430" r="22" fill="#D97757" fill-opacity="0.45"/><circle cx="890" cy="360" r="26" fill="#D97757" fill-opacity="0.62"/><circle cx="980" cy="290" r="30" fill="#D97757" fill-opacity="0.79"/><circle cx="1070" cy="220" r="34" fill="#D97757" fill-opacity="0.96"/><path d="M800 430 L890 360 L980 290 L1070 220" stroke="#ECAE8F" stroke-width="3" stroke-dasharray="8 10" fill="none"/></g>
+<text x="600" y="385" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#FBF6F3">ED<tspan fill="#D97757">ITH</tspan></text>
+<text x="600" y="445" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#ECAE8F">KI-Einführung</text>
+<text x="600" y="505" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#FBF6F3" fill-opacity=".55">JKB Software · Blog</text>
+</svg>
