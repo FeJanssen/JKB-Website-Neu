@@ -20,6 +20,41 @@
     .nav-cta a{white-space:nowrap}
     @media (max-width:1180px){.nav-cta .btn-ghost{display:none}}
   </style>
+  <style>
+    .anfrage-section{padding:100px 0;background:var(--bg-alt)}
+    .anfrage-inner{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:start}
+    .anfrage-points{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+    .anfrage-points li{display:flex;gap:12px;align-items:flex-start;color:var(--text-2);font-size:.98rem;line-height:1.5}
+    .anfrage-points .check-icon{flex:0 0 auto}
+    .anfrage-contact{margin-top:32px;padding-top:24px;border-top:1px solid var(--border);display:grid;gap:8px;font-size:.95rem;color:var(--text-2)}
+    .anfrage-contact a{color:var(--accent);text-decoration:none;font-weight:500}
+    .anfrage-contact a:hover{text-decoration:underline}
+    .anfrage-card{background:var(--surface-2);border:1px solid var(--accent-border);border-radius:var(--radius-lg);padding:40px;box-shadow:var(--shadow-md)}
+    .anfrage-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+    .anfrage-field{display:flex;flex-direction:column;gap:7px}
+    .anfrage-field.full{grid-column:1/-1}
+    .anfrage-field label{font-size:.85rem;font-weight:600;color:var(--text-1)}
+    .anfrage-field label .req{color:var(--accent);margin-left:2px}
+    .anfrage-field label .opt{font-weight:400;color:var(--text-3)}
+    .anfrage-field input,.anfrage-field select,.anfrage-field textarea{font:inherit;font-size:.97rem;color:var(--text-1);background:var(--surface);border:1px solid rgba(36,24,18,.14);border-radius:12px;padding:13px 16px;transition:border-color .2s,box-shadow .2s;width:100%;box-sizing:border-box}
+    .anfrage-field select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23D97757' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px;cursor:pointer}
+    .anfrage-field textarea{resize:vertical;min-height:120px}
+    .anfrage-field input::placeholder,.anfrage-field textarea::placeholder{color:var(--text-3)}
+    .anfrage-field input:focus,.anfrage-field select:focus,.anfrage-field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-ghost)}
+    .anfrage-field.invalid input,.anfrage-field.invalid select{border-color:#C0392B;box-shadow:0 0 0 4px rgba(192,57,43,.08)}
+    .anfrage-error{display:none;font-size:.8rem;color:#C0392B}
+    .anfrage-field.invalid .anfrage-error{display:block}
+    .anfrage-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+    .anfrage-submit{margin-top:26px;width:100%;justify-content:center;border:none;cursor:pointer;font:inherit}
+    .anfrage-submit:disabled{opacity:.6;cursor:not-allowed}
+    .anfrage-privacy{margin:14px 0 0;font-size:.8rem;color:var(--text-3);line-height:1.5}
+    .anfrage-privacy a{color:var(--text-2)}
+    .anfrage-status{display:none;margin-top:18px;padding:14px 18px;border-radius:12px;font-size:.92rem;line-height:1.5}
+    .anfrage-status.ok{display:block;background:rgba(46,125,50,.08);border:1px solid rgba(46,125,50,.25);color:#2E6B32}
+    .anfrage-status.err{display:block;background:rgba(192,57,43,.07);border:1px solid rgba(192,57,43,.25);color:#A93226}
+    @media (max-width:900px){.anfrage-inner{grid-template-columns:1fr;gap:40px}}
+    @media (max-width:560px){.anfrage-section{padding:72px 0}.anfrage-card{padding:26px 20px}.anfrage-grid{grid-template-columns:1fr}}
+  </style>
 </head>
 <body>
 
@@ -31,7 +66,7 @@
     <a href="#integrations">Integrationen</a>
     <a href="#faq">FAQ</a>
     <a href="/">JKB Software</a>
-    <a href="/contact" class="mobile-cta btn-primary">Jetzt anfragen</a>
+    <a href="#anfrage" class="mobile-cta btn-primary">Jetzt anfragen</a>
   </div>
 
   <!-- ── 1. NAV ── -->
@@ -47,7 +82,7 @@
       </ul>
       <div class="nav-cta">
         <a href="/" class="btn-ghost">JKB Software</a>
-        <a href="/contact" class="btn-primary">Jetzt anfragen</a>
+        <a href="#anfrage" class="btn-primary">Jetzt anfragen</a>
       </div>
       <button class="nav-hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -71,7 +106,7 @@
             Wir passen Claude mit Konnektoren und Code an Ihr Unternehmen an – verbunden mit MS365, ERP-Systemen und Ihren Wissensdatenbanken.
           </p>
           <div class="hero-actions reveal reveal-delay-3">
-            <a href="/contact" class="btn-primary-lg">
+            <a href="#anfrage" class="btn-primary-lg">
               Jetzt Beratung anfragen
               <span class="btn-arrow">→</span>
             </a>
@@ -700,11 +735,84 @@ document.getElementById('logo-more-btn').addEventListener('click',function(){
           <p class="cta-sub">Lassen Sie uns gemeinsam herausfinden, wie Claude Ihr Unternehmen unterstützen kann – unverbindlich und persönlich.</p>
         </div>
         <div class="cta-actions">
-          <a href="/contact" class="btn-cta-primary">
+          <a href="#anfrage" class="btn-cta-primary">
             Jetzt anfragen
             <span>→</span>
           </a>
-          <a href="/contact" class="btn-cta-ghost">Demo vereinbaren</a>
+          <a href="#anfrage" class="btn-cta-ghost">Beratung anfragen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 11b. ANFRAGEFORMULAR ── -->
+  <section class="anfrage-section" id="anfrage">
+    <div class="container">
+      <div class="anfrage-inner">
+        <div class="anfrage-intro reveal">
+          <div class="section-label">Anfrage</div>
+          <h2 class="section-title">Ihre KI,<br><em>in wenigen Schritten</em></h2>
+          <p class="section-sub">Erzählen Sie uns kurz von Ihrem Unternehmen. Wir melden uns persönlich und besprechen mit Ihnen, wie Claude Ihr Team konkret entlasten kann – unverbindlich.</p>
+          <ul class="anfrage-points">
+            <li><div class="check-icon">✓</div><span>Persönliche Rückmeldung durch unser Team</span></li>
+            <li><div class="check-icon">✓</div><span>Analyse Ihrer Systeme und Anwendungsfälle</span></li>
+            <li><div class="check-icon">✓</div><span>Klare Empfehlung, welche Konnektoren Sie brauchen</span></li>
+          </ul>
+          <div class="anfrage-contact">
+            <span>Lieber direkt? <a href="mailto:vertrieb@jkb-software.com">vertrieb@jkb-software.com</a></span>
+            <span>Telefon: <a href="tel:+4917621407981">+49 176 21407981</a></span>
+          </div>
+        </div>
+        <div class="anfrage-card reveal reveal-delay-1">
+          <form id="edith-form" name="edith-anfrage" method="POST" action="/edith.html" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+            <input type="hidden" name="form-name" value="edith-anfrage">
+            <p class="anfrage-hp" aria-hidden="true"><label>Nicht ausfüllen: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+            <div class="anfrage-grid">
+                <div class="anfrage-field">
+                  <label for="af-name">Name<span class="req" aria-hidden="true">*</span></label>
+                  <input id="af-name" name="name" type="text" autocomplete="name" placeholder="Vor- und Nachname" required aria-describedby="af-name-err">
+                  <span class="anfrage-error" id="af-name-err">Bitte geben Sie Ihren Namen an.</span>
+                </div>
+                <div class="anfrage-field">
+                  <label for="af-firma">Firmenname<span class="req" aria-hidden="true">*</span></label>
+                  <input id="af-firma" name="firma" type="text" autocomplete="organization" placeholder="Ihr Unternehmen" required aria-describedby="af-firma-err">
+                  <span class="anfrage-error" id="af-firma-err">Bitte geben Sie Ihren Firmennamen an.</span>
+                </div>
+                <div class="anfrage-field">
+                  <label for="af-email">E-Mail<span class="req" aria-hidden="true">*</span></label>
+                  <input id="af-email" name="email" type="email" autocomplete="email" placeholder="name@firma.de" required aria-describedby="af-email-err">
+                  <span class="anfrage-error" id="af-email-err">Bitte geben Sie eine gültige E-Mail-Adresse an.</span>
+                </div>
+                <div class="anfrage-field">
+                  <label for="af-tel">Telefonnummer<span class="req" aria-hidden="true">*</span></label>
+                  <input id="af-tel" name="telefon" type="tel" autocomplete="tel" placeholder="+49 …" required pattern="[0-9+()/ .-]{6,}" aria-describedby="af-tel-err">
+                  <span class="anfrage-error" id="af-tel-err">Bitte geben Sie eine gültige Telefonnummer an.</span>
+                </div>
+                <div class="anfrage-field full">
+                  <label for="af-ma">Wie viele Mitarbeitende würden EDITH nutzen?<span class="req" aria-hidden="true">*</span></label>
+                  <select id="af-ma" name="mitarbeiter" required aria-describedby="af-ma-err">
+                    <option value="" selected disabled>Bitte auswählen</option>
+                    <option>1–10</option>
+                    <option>11–25</option>
+                    <option>26–50</option>
+                    <option>51–100</option>
+                    <option>101–250</option>
+                    <option>Mehr als 250</option>
+                  </select>
+                  <span class="anfrage-error" id="af-ma-err">Bitte wählen Sie eine Anzahl aus.</span>
+                </div>
+                <div class="anfrage-field full">
+                  <label for="af-notiz">Notizen <span class="opt">(optional)</span></label>
+                  <textarea id="af-notiz" name="notizen" rows="5" placeholder="Was soll die KI für Sie übernehmen? Welche Systeme nutzen Sie (z. B. Microsoft 365, ERP, CRM)?"></textarea>
+                </div>
+            </div>
+            <button type="submit" class="btn-primary-lg anfrage-submit" id="edith-submit">
+              <span id="edith-submit-label">Anfrage senden</span>
+              <span class="btn-arrow">→</span>
+            </button>
+            <p class="anfrage-privacy">Mit <span style="color:var(--accent)">*</span> markierte Felder sind Pflichtfelder. Ihre Angaben verwenden wir nur zur Bearbeitung Ihrer Anfrage. Mehr dazu in unserer <a href="/privacy-policy">Datenschutzerklärung</a>.</p>
+            <div class="anfrage-status" id="edith-status" role="status" aria-live="polite"></div>
+          </form>
         </div>
       </div>
     </div>
@@ -741,7 +849,7 @@ document.getElementById('logo-more-btn').addEventListener('click',function(){
         <div>
           <div class="footer-col-label">Kontakt</div>
           <div class="footer-links">
-            <a href="/contact">Kontaktformular</a>
+            <a href="#anfrage">Anfrageformular</a>
             <a href="mailto:vertrieb@jkb-software.com">vertrieb@jkb-software.com</a>
             <a href="tel:+4917621407981">+49 176 21407981</a>
           </div>
@@ -761,5 +869,44 @@ document.getElementById('logo-more-btn').addEventListener('click',function(){
   </footer>
 
   <script src="/edith-assets/templatemo-622-clearwave.js"></script>
+  <script>
+  (function(){
+    var form=document.getElementById('edith-form'); if(!form) return;
+    var btn=document.getElementById('edith-submit'), label=document.getElementById('edith-submit-label'), status=document.getElementById('edith-status');
+    var emailRe=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    function check(el){
+      var v=(el.value||'').trim(), ok=true;
+      if(el.required && !v) ok=false;
+      else if(el.type==='email' && v && !emailRe.test(v)) ok=false;
+      else if(el.type==='tel' && v && !/^[0-9+()\/ .-]{6,}$/.test(v)) ok=false;
+      el.closest('.anfrage-field').classList.toggle('invalid',!ok);
+      el.setAttribute('aria-invalid',ok?'false':'true');
+      return ok;
+    }
+    var required=[].slice.call(form.querySelectorAll('[required]'));
+    required.forEach(function(el){
+      el.addEventListener('blur',function(){ if(el.value) check(el); });
+      el.addEventListener('input',function(){ if(el.closest('.anfrage-field').classList.contains('invalid')) check(el); });
+      el.addEventListener('change',function(){ check(el); });
+    });
+    function setStatus(cls,msg){ status.className='anfrage-status '+cls; status.textContent=msg; }
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      status.className='anfrage-status'; status.textContent='';
+      var firstBad=null;
+      required.forEach(function(el){ if(!check(el) && !firstBad) firstBad=el; });
+      if(firstBad){ firstBad.focus(); setStatus('err','Bitte füllen Sie alle Pflichtfelder korrekt aus.'); return; }
+      btn.disabled=true; label.textContent='Wird gesendet …';
+      fetch('/edith.html',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()})
+        .then(function(r){
+          if(!r.ok) throw new Error('status '+r.status);
+          form.reset();
+          setStatus('ok','Vielen Dank! Ihre Anfrage ist bei uns eingegangen – wir melden uns in Kürze persönlich bei Ihnen.');
+        })
+        .catch(function(){ setStatus('err','Das hat leider nicht geklappt. Bitte versuchen Sie es erneut oder schreiben Sie uns an vertrieb@jkb-software.com.'); })
+        .then(function(){ btn.disabled=false; label.textContent='Anfrage senden'; });
+    });
+  })();
+  </script>
 </body>
 </html>
