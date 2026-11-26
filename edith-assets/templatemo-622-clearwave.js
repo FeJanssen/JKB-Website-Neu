@@ -311,5 +311,5 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
         item.querySelector('.faq-question').setAttribute('aria-expanded', String(allOpen));
       });
       faqToggleIcon.textContent = allOpen ? '−' : '+';
-      faqToggleAllBtn.lastChild.textContent = allOpen ? ' Collapse all' : ' Expand all';
+      faqToggleAllBtn.lastChild.textContent = allOpen ? ' Alle schließen' : ' Alle öffnen';
     });

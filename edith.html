@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>EDITH – Ihre Unternehmens-KI | JKB Software</title>
+  <meta name="description" content="EDITH von JKB Software: Wir passen Claude an Ihr Unternehmen an – mit Konnektoren zu Microsoft 365, ERP-Systemen und Ihren Wissensdatenbanken. DSGVO-konform, eingerichtet und betreut von uns." />
   <!--
   TemplateMo 622 EDITH
   https://templatemo.com/tm-622-edith
@@ -15,36 +16,40 @@
 
   <link rel="stylesheet" href="/edith-assets/templatemo-622-clearwave.css" />
 <link rel="shortcut icon" type="image/png" href="/Assets/logoohnehintergund.png">
+  <style>
+    .nav-cta a{white-space:nowrap}
+    @media (max-width:1180px){.nav-cta .btn-ghost{display:none}}
+  </style>
 </head>
 <body>
 
   <!-- ── MOBILE MENU ── -->
   <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation">
-    <a href="#screens">Lösung</a>
+    <a href="#screens">Anwendungen</a>
     <a href="#features">Leistungen</a>
-    
-    <a href="#testimonials">Stimmen</a>
+    <a href="#einsatz">Einsatzbereiche</a>
     <a href="#integrations">Integrationen</a>
     <a href="#faq">FAQ</a>
+    <a href="/">JKB Software</a>
     <a href="/contact" class="mobile-cta btn-primary">Jetzt anfragen</a>
   </div>
 
   <!-- ── 1. NAV ── -->
-  <nav class="nav" id="mainNav" role="navigation" aria-label="Main navigation">
+  <nav class="nav" id="mainNav" role="navigation" aria-label="Hauptnavigation">
     <div class="nav-inner">
-      <a href="#" class="nav-logo">ED<span>ITH</span></a>
+      <a href="/edith.html" class="nav-logo" aria-label="EDITH – zum Seitenanfang">ED<span>ITH</span></a>
       <ul class="nav-links" role="list">
-        <li><a href="#screens">Lösung</a></li>
+        <li><a href="#screens">Anwendungen</a></li>
         <li><a href="#features">Leistungen</a></li>
-        
-        <li><a href="#testimonials">Stimmen</a></li>
+        <li><a href="#einsatz">Einsatzbereiche</a></li>
+        <li><a href="#integrations">Integrationen</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
       <div class="nav-cta">
-        <a href="/contact" class="btn-ghost">Kontakt</a>
+        <a href="/" class="btn-ghost">JKB Software</a>
         <a href="/contact" class="btn-primary">Jetzt anfragen</a>
       </div>
-      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <button class="nav-hamburger" id="hamburger" aria-label="Menü öffnen" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -99,7 +104,7 @@
             <div class="dashboard-body">
               <div class="db-header">
                 <div class="db-title">EDITH Insights</div>
-                <div class="db-tag">Live</div>
+                <div class="db-tag">Beispiel</div>
               </div>
               <div class="db-chart">
                 <div class="db-bar" style="height:35%"></div>
@@ -134,7 +139,7 @@
             <div class="float-badge-icon">✦</div>
             <div class="float-badge-text">
               <strong>Neue Integration</strong>
-              <span>MS365 verbunden · gerade eben</span>
+              <span>Microsoft 365 verbunden</span>
             </div>
           </div>
           <div class="hero-float-badge-2">
@@ -193,27 +198,25 @@
   <section class="carousel-section" id="screens">
     <div class="container">
       <div class="carousel-header">
-        <div class="section-label reveal">Mobile App</div>
-        <h2 class="section-title reveal reveal-delay-1">Ihre Unternehmens-KI,<br><em>immer dabei</em></h2>
-        <p class="section-sub reveal reveal-delay-2">EDITH bringt Ihr gesamtes Firmenwissen auf jedes Gerät – fragen Sie Ihre KI unterwegs, im Meeting oder am Schreibtisch.</p>
+        <div class="section-label reveal">Anwendungsbeispiele</div>
+        <h2 class="section-title reveal reveal-delay-1">Ihre Unternehmens-KI,<br><em>im Arbeitsalltag</em></h2>
+        <p class="section-sub reveal reveal-delay-2">So setzen Sie Claude mit EDITH im Alltag ein – am Schreibtisch, im Meeting oder unterwegs auf dem Smartphone.</p>
       </div>
     </div>
     <div class="carousel-zoom">
-      <button class="zoom-btn" id="zoomOut" aria-label="Zoom out">−</button>
+      <button class="zoom-btn" id="zoomOut" aria-label="Verkleinern">−</button>
       <div class="zoom-pips" id="zoomPips"></div>
-      <button class="zoom-btn" id="zoomIn" aria-label="Zoom in">+</button>
+      <button class="zoom-btn" id="zoomIn" aria-label="Vergrößern">+</button>
     </div>
 
     <div class="carousel-stage" id="carouselStage">
       <div class="carousel-track" id="carouselTrack">
 
-        <!-- Phone screens: 5 different screen designs + extras for looping -->
-        <!-- We will render 7 cards and cycle positions -->
-
+        
         <div class="phone-card" data-pos="left2" data-index="0">
           <div class="phone-shell">
             <div class="phone-screen">
-              <img src="/edith-assets/images/1.png" alt="App screen 1" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
+              <img src="/edith-assets/images/1.png" alt="EDITH Anwendungsbeispiel 1" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
             </div>
           </div>
 
@@ -222,7 +225,7 @@
         <div class="phone-card" data-pos="left1" data-index="1">
           <div class="phone-shell">
             <div class="phone-screen">
-              <img src="/edith-assets/images/2.png" alt="App screen 2" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
+              <img src="/edith-assets/images/2.png" alt="EDITH Anwendungsbeispiel 2" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
             </div>
           </div>
 
@@ -231,7 +234,7 @@
         <div class="phone-card" data-pos="center" data-index="2">
           <div class="phone-shell">
             <div class="phone-screen">
-              <img src="/edith-assets/images/3.png" alt="App screen 3" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
+              <img src="/edith-assets/images/3.png" alt="EDITH Anwendungsbeispiel 3" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
             </div>
           </div>
 
@@ -240,7 +243,7 @@
         <div class="phone-card" data-pos="right1" data-index="3">
           <div class="phone-shell">
             <div class="phone-screen">
-              <img src="/edith-assets/images/4.png" alt="App screen 4" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
+              <img src="/edith-assets/images/4.png" alt="EDITH Anwendungsbeispiel 4" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
             </div>
           </div>
 
@@ -249,7 +252,7 @@
         <div class="phone-card" data-pos="right2" data-index="4">
           <div class="phone-shell">
             <div class="phone-screen">
-              <img src="/edith-assets/images/5.png" alt="App screen 5" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
+              <img src="/edith-assets/images/5.png" alt="EDITH Anwendungsbeispiel 5" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
             </div>
           </div>
 
@@ -259,11 +262,11 @@
     </div>
 
     <div style="display:flex;align-items:center;justify-content:center;gap:24px;width:100%;margin-top:48px;">
-      <button class="carousel-btn" id="carouselPrev" aria-label="Previous screen">
+      <button class="carousel-btn" id="carouselPrev" aria-label="Vorheriges Beispiel">
         <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
       </button>
       <div class="carousel-dots" id="carouselDots"></div>
-      <button class="carousel-btn" id="carouselNext" aria-label="Next screen">
+      <button class="carousel-btn" id="carouselNext" aria-label="Nächstes Beispiel">
         <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
       </button>
     </div>
@@ -331,23 +334,15 @@
         <div class="feature-visual reveal reveal-delay-1">
           <div class="feature-visual-inner">
             <div class="fv-card">
-              <div class="fv-card-label">Aktive Workflows</div>
-              <div class="fv-list" style="margin-top:8px">
-                <div class="fv-list-item"><span class="fv-list-name">Wochenbericht → Teams</span><span class="fv-pill green">Läuft</span></div>
-                <div class="fv-list-item"><span class="fv-list-name">Neue Anfrage → Vertrieb informieren</span><span class="fv-pill green">Läuft</span></div>
-                <div class="fv-list-item"><span class="fv-list-name">Rechnung fällig → Buchhaltung</span><span class="fv-pill blue">Aktiv</span></div>
-                <div class="fv-list-item"><span class="fv-list-name">Report → SharePoint</span><span class="fv-pill dim">Pausiert</span></div>
-              </div>
+              <div class="fv-card-label">Frage einer Mitarbeiterin</div>
+              <div class="fv-list-name" style="margin-top:8px">„Wie viele Urlaubstage bleiben bei Teilzeit mit 3 Tagen pro Woche?“</div>
             </div>
-            <div class="fv-row">
-              <div class="fv-card fv-wide">
-                <div class="fv-card-label">Gesparte Stunden / Monat</div>
-                <div class="fv-card-val">148h</div>
-                <div class="fv-card-bar"><div class="fv-card-bar-fill" style="width:91%"></div></div>
-              </div>
-              <div class="fv-card">
-                <div class="fv-card-label">Workflows</div>
-                <div class="fv-card-val">24</div>
+            <div class="fv-card">
+              <div class="fv-card-label">Antwort von EDITH</div>
+              <div class="fv-list-name" style="margin-top:8px">Bei 3 Arbeitstagen pro Woche stehen Ihnen anteilig 18 Urlaubstage zu.</div>
+              <div class="fv-list" style="margin-top:10px">
+                <div class="fv-list-item"><span class="fv-list-name">Quelle: Urlaubsrichtlinie.pdf, S. 2</span><span class="fv-pill green">Beleg</span></div>
+                <div class="fv-list-item"><span class="fv-list-name">Quelle: SharePoint › Personal</span><span class="fv-pill blue">Verknüpft</span></div>
               </div>
             </div>
           </div>
@@ -368,27 +363,24 @@
         </div>
         <div class="feature-visual reveal reveal-delay-1">
           <div class="feature-visual-inner">
-            <div class="fv-row">
-              <div class="fv-card fv-wide">
-                <div class="fv-card-label">Jetzt online</div>
-                <div style="display:flex;gap:-4px;margin-top:6px">
-                  <div style="width:28px;height:28px;border-radius:50%;background:var(--accent);border:2px solid var(--surface);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#fff">A</div>
-                  <div style="width:28px;height:28px;border-radius:50%;background:var(--accent-mid);border:2px solid var(--surface);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#fff;margin-left:-6px">K</div>
-                  <div style="width:28px;height:28px;border-radius:50%;background:#6B5A50;border:2px solid var(--surface);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#fff;margin-left:-6px">M</div>
-                  <div style="width:28px;height:28px;border-radius:50%;background:var(--bg-alt);border:2px solid var(--surface);display:flex;align-items:center;justify-content:center;font-size:9px;color:var(--text-2);margin-left:-6px">+5</div>
-                </div>
-              </div>
-              <div class="fv-card">
-                <div class="fv-card-label">Offene Aufgaben</div>
-                <div class="fv-card-val">37</div>
+            <div class="fv-card">
+              <div class="fv-card-label">Aktive Workflows</div>
+              <div class="fv-list" style="margin-top:8px">
+                <div class="fv-list-item"><span class="fv-list-name">Wochenbericht → Teams</span><span class="fv-pill green">Läuft</span></div>
+                <div class="fv-list-item"><span class="fv-list-name">Neue Anfrage → Vertrieb informieren</span><span class="fv-pill green">Läuft</span></div>
+                <div class="fv-list-item"><span class="fv-list-name">Rechnung fällig → Buchhaltung</span><span class="fv-pill blue">Aktiv</span></div>
+                <div class="fv-list-item"><span class="fv-list-name">Report → SharePoint</span><span class="fv-pill dim">Pausiert</span></div>
               </div>
             </div>
-            <div class="fv-card">
-              <div class="fv-card-label">Letzte Kommentare</div>
-              <div class="fv-list" style="margin-top:8px">
-                <div class="fv-list-item"><span class="fv-list-name">Alex → Konnektor aktualisiert</span><span class="fv-pill green">Erledigt</span></div>
-                <div class="fv-list-item"><span class="fv-list-name">Kim → Review angefragt</span><span class="fv-pill blue">Offen</span></div>
-                <div class="fv-list-item"><span class="fv-list-name">Maya → Freigegeben</span><span class="fv-pill green">Fertig</span></div>
+            <div class="fv-row">
+              <div class="fv-card fv-wide">
+                <div class="fv-card-label">Automatisierte Abläufe</div>
+                <div class="fv-card-val">Ihre Prozesse</div>
+                <div class="fv-card-bar"><div class="fv-card-bar-fill" style="width:91%"></div></div>
+              </div>
+              <div class="fv-card">
+                <div class="fv-card-label">Kanäle</div>
+                <div class="fv-card-val">Teams · Mail</div>
               </div>
             </div>
           </div>
@@ -403,92 +395,87 @@
       <div class="stats-grid">
         <div class="stat-card reveal">
           <div class="stat-rule"></div>
-          <div class="stat-value"><span class="stat-num" data-target="50">0</span><span class="stat-suffix">k+</span></div>
-          <div class="stat-label">Weniger Suchzeit</div>
-          <div class="stat-sublabel">Für Wissen &amp; Dokumente</div>
+          <div class="stat-value"><span class="stat-num" data-target="1100">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-label">Verfügbare Konnektoren</div>
+          <div class="stat-sublabel">Fehlende entwickeln wir individuell</div>
         </div>
         <div class="stat-card reveal reveal-delay-1">
           <div class="stat-rule"></div>
-          <div class="stat-value"><span class="stat-num" data-target="34">0</span><span class="stat-suffix">%</span></div>
-          <div class="stat-label">Produktivitätsgewinn</div>
-          <div class="stat-sublabel">In den ersten 30 Tagen</div>
+          <div class="stat-value"><span class="stat-num" data-target="0">0</span></div>
+          <div class="stat-label">KI-Vorkenntnisse nötig</div>
+          <div class="stat-sublabel">Einrichtung &amp; Schulung übernehmen wir</div>
         </div>
         <div class="stat-card reveal reveal-delay-2">
           <div class="stat-rule"></div>
-          <div class="stat-value"><span class="stat-num" data-target="99" data-decimal="9">0</span><span class="stat-suffix">%</span></div>
-          <div class="stat-label">Verfügbarkeit</div>
-          <div class="stat-sublabel">Überwacht rund um die Uhr</div>
+          <div class="stat-value"><span class="stat-num" data-target="1">0</span></div>
+          <div class="stat-label">Fester Ansprechpartner</div>
+          <div class="stat-sublabel">Von der Analyse bis zum Betrieb</div>
         </div>
         <div class="stat-card reveal reveal-delay-3">
           <div class="stat-rule"></div>
-          <div class="stat-value"><span class="stat-num" data-target="18">0</span><span class="stat-suffix">h</span></div>
-          <div class="stat-label">Gespart pro Team / Woche</div>
-          <div class="stat-sublabel">Im Durchschnitt unserer Kunden</div>
+          <div class="stat-value"><span class="stat-num" data-target="100">0</span><span class="stat-suffix">%</span></div>
+          <div class="stat-label">DSGVO-konforme Verarbeitung</div>
+          <div class="stat-sublabel">Verschlüsselt &amp; rollenbasiert</div>
         </div>
       </div>
     </div>
   </section>
-  <!-- ── 8. TESTIMONIALS ── -->
-  <section class="testimonials-section" id="testimonials">
+  <!-- ── 8. EINSATZBEREICHE ── -->
+  <section class="testimonials-section" id="einsatz">
     <div class="container">
       <div class="testimonials-header">
-        <div class="section-label reveal">Kundenstimmen</div>
-        <h2 class="section-title reveal reveal-delay-1">Unternehmen, die <em>EDITH</em> nutzen</h2>
-        <p class="section-sub reveal reveal-delay-2">Das sagen Unternehmen, die Claude mit EDITH an ihre Systeme angebunden haben.</p>
+        <div class="section-label reveal">Einsatzbereiche</div>
+        <h2 class="section-title reveal reveal-delay-1">Wo <em>EDITH</em> Ihr Team entlastet</h2>
+        <p class="section-sub reveal reveal-delay-2">Typische Aufgaben, die Claude mit EDITH in Unternehmen übernimmt – angebunden an Ihre bestehenden Systeme.</p>
       </div>
       <div class="testimonials-grid">
         <div class="testimonial-card tall reveal">
-          <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-          <p class="testimonial-quote">"Unsere Mitarbeiter finden Richtlinien und Prozesse jetzt in Sekunden statt in Stunden. EDITH beantwortet Fragen direkt aus unserer eigenen Wissensdatenbank – mit Quellenangabe. Das hat unsere interne Kommunikation spürbar entlastet."</p>
+          <p class="testimonial-quote">Mitarbeitende fragen in natürlicher Sprache und erhalten Antworten aus Ihren eigenen Dokumenten – mit Quellenangabe. Statt Ordner zu durchsuchen oder Kollegen zu fragen, ist das Firmenwissen in Sekunden abrufbar.</p>
           <div class="testimonial-author">
-            <div class="author-avatar">SL</div>
+            <div class="author-avatar">WB</div>
             <div>
-              <div class="author-name">Sarah Lindqvist</div>
-              <div class="author-role">Leiterin Operations · Mittelständler</div>
+              <div class="author-name">Wissen &amp; Organisation</div>
+              <div class="author-role">Richtlinien, Handbücher, Prozesse</div>
             </div>
           </div>
         </div>
         <div class="testimonial-card reveal reveal-delay-1">
-          <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-          <p class="testimonial-quote">"Die Anbindung an unser ERP war der Gamechanger. Die KI kennt unsere Artikel, Kunden und Prozesse – Angebote erstellen geht jetzt doppelt so schnell."</p>
+          <p class="testimonial-quote">Mit Anbindung an ERP und CRM kennt Claude Ihre Artikel, Kunden und Konditionen. Angebote, Gesprächsnotizen und Follow-up-Mails entstehen als fertiger Entwurf.</p>
           <div class="testimonial-author">
-            <div class="author-avatar">MR</div>
+            <div class="author-avatar">VT</div>
             <div>
-              <div class="author-name">Marcus Reyes</div>
-              <div class="author-role">Produktleiter · Handelsunternehmen</div>
+              <div class="author-name">Vertrieb</div>
+              <div class="author-role">Angebote, CRM, Follow-ups</div>
             </div>
           </div>
         </div>
         <div class="testimonial-card reveal reveal-delay-2">
-          <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-          <p class="testimonial-quote">"Die Einführung im 30-Personen-Team hat einen Nachmittag gedauert. JKB hat alles eingerichtet und geschult."</p>
+          <p class="testimonial-quote">Kennzahlen aus ERP oder DATEV werden zusammengefasst und erklärt – der Monatsbericht liegt als Entwurf bereit, statt manuell aus Tabellen gebaut zu werden.</p>
           <div class="testimonial-author">
-            <div class="author-avatar">PK</div>
+            <div class="author-avatar">BH</div>
             <div>
-              <div class="author-name">Priya Kapoor</div>
-              <div class="author-role">Entwicklungsleiterin · Software-Haus</div>
+              <div class="author-name">Buchhaltung &amp; Controlling</div>
+              <div class="author-role">Auswertungen, Belege, Berichte</div>
             </div>
           </div>
         </div>
         <div class="testimonial-card reveal reveal-delay-1">
-          <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-          <p class="testimonial-quote">"Dank der MS365-Integration arbeitet die KI direkt mit unseren Mails, Dokumenten und Teams-Kanälen. Kein Kontextwechsel mehr."</p>
+          <p class="testimonial-quote">Claude arbeitet direkt mit Ihren Mails, Terminen, Dokumenten und Teams-Kanälen: Postfach zusammenfassen, Meetings vorbereiten, Dateien finden – ohne Kontextwechsel.</p>
           <div class="testimonial-author">
-            <div class="author-avatar">TW</div>
+            <div class="author-avatar">M3</div>
             <div>
-              <div class="author-name">Tom Wainwright</div>
-              <div class="author-role">CFO · Produktionsbetrieb</div>
+              <div class="author-name">Microsoft 365</div>
+              <div class="author-role">Outlook, Teams, SharePoint</div>
             </div>
           </div>
         </div>
         <div class="testimonial-card reveal reveal-delay-2">
-          <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-          <p class="testimonial-quote">"Der Support liest wirklich mit: Eine Frage zu einem individuellen Konnektor war in unter zwei Stunden beantwortet."</p>
+          <p class="testimonial-quote">Wochenberichte, Marktrecherchen und Entscheidungsvorlagen aus Ihren eigenen Daten – automatisch vorbereitet und regelmäßig aktualisiert.</p>
           <div class="testimonial-author">
-            <div class="author-avatar">AN</div>
+            <div class="author-avatar">GF</div>
             <div>
-              <div class="author-name">Aiko Nakamura</div>
-              <div class="author-role">CTO · Dienstleister</div>
+              <div class="author-name">Geschäftsführung</div>
+              <div class="author-role">Überblick &amp; Entscheidungen</div>
             </div>
           </div>
         </div>
@@ -522,7 +509,7 @@
 .btn-show-more:hover{background:var(--accent-mid,#E08A64)}
 .conn-more{text-align:center;margin-top:22px;color:var(--text-2,#5C463A);font-size:1rem;font-weight:500}
 </style>
-<div class="conn-count">1126 Konnektoren</div>
+<div class="conn-count">Über 1.100 verfügbare Konnektoren – eine Auswahl</div>
 <div class="logo-wrap" id="logo-wrap">
 <div class="logo-grid">
 <div class="logo-tile" title="Google Drive"><img src="https://www.google.com/s2/favicons?domain=drive.google.com&sz=128" alt="Google Drive" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
@@ -547,7 +534,6 @@
 <div class="logo-tile" title="Vercel"><img src="https://www.google.com/s2/favicons?domain=vercel.com&sz=128" alt="Vercel" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Zoom"><img src="https://www.google.com/s2/favicons?domain=zoom.us&sz=128" alt="Zoom" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Granola"><img src="https://www.google.com/s2/favicons?domain=granola.ai&sz=128" alt="Granola" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
-<div class="logo-tile" title="Spotify"><img src="https://www.google.com/s2/favicons?domain=spotify.com&sz=128" alt="Spotify" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Indeed"><img src="https://www.google.com/s2/favicons?domain=indeed.com&sz=128" alt="Indeed" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Gamma"><img src="https://www.google.com/s2/favicons?domain=gamma.app&sz=128" alt="Gamma" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Wispr Flow"><img src="https://www.google.com/s2/favicons?domain=wisprflow.ai&sz=128" alt="Wispr Flow" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
@@ -557,13 +543,11 @@
 <div class="logo-tile" title="PubMed"><img src="https://www.google.com/s2/favicons?domain=pubmed.ncbi.nlm.nih.gov&sz=128" alt="PubMed" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Airtable"><img src="https://www.google.com/s2/favicons?domain=airtable.com&sz=128" alt="Airtable" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Lucid"><img src="https://www.google.com/s2/favicons?domain=lucid.co&sz=128" alt="Lucid" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
-<div class="logo-tile" title="vidIQ"><img src="https://www.google.com/s2/favicons?domain=vidiq.com&sz=128" alt="vidIQ" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="ClickUp"><img src="https://www.google.com/s2/favicons?domain=clickup.com&sz=128" alt="ClickUp" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="ElevenLabs"><img src="https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=128" alt="ElevenLabs" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Datadog"><img src="https://www.google.com/s2/favicons?domain=datadoghq.com&sz=128" alt="Datadog" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Docusign"><img src="https://www.google.com/s2/favicons?domain=docusign.com&sz=128" alt="Docusign" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Windsor.ai"><img src="https://www.google.com/s2/favicons?domain=windsor.ai&sz=128" alt="Windsor.ai" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
-<div class="logo-tile" title="Strava"><img src="https://www.google.com/s2/favicons?domain=strava.com&sz=128" alt="Strava" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Sentry"><img src="https://www.google.com/s2/favicons?domain=sentry.io&sz=128" alt="Sentry" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Apollo.io"><img src="https://www.google.com/s2/favicons?domain=apollo.io&sz=128" alt="Apollo.io" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Stripe"><img src="https://www.google.com/s2/favicons?domain=stripe.com&sz=128" alt="Stripe" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
@@ -592,7 +576,6 @@
 <div class="logo-tile" title="QuickBooks"><img src="https://www.google.com/s2/favicons?domain=quickbooks.intuit.com&sz=128" alt="QuickBooks" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Webflow"><img src="https://www.google.com/s2/favicons?domain=webflow.com&sz=128" alt="Webflow" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Plaud"><img src="https://www.google.com/s2/favicons?domain=plaud.ai&sz=128" alt="Plaud" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
-<div class="logo-tile" title="Expedia"><img src="https://www.google.com/s2/favicons?domain=expedia.com&sz=128" alt="Expedia" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Clay"><img src="https://www.google.com/s2/favicons?domain=clay.com&sz=128" alt="Clay" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Fireflies"><img src="https://www.google.com/s2/favicons?domain=fireflies.ai&sz=128" alt="Fireflies" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Netlify"><img src="https://www.google.com/s2/favicons?domain=netlify.com&sz=128" alt="Netlify" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
@@ -607,12 +590,9 @@
 <div class="logo-tile" title="S&P Global"><img src="https://www.google.com/s2/favicons?domain=spglobal.com&sz=128" alt="S&P Global" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="n8n"><img src="https://www.google.com/s2/favicons?domain=n8n.io&sz=128" alt="n8n" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Fathom"><img src="https://www.google.com/s2/favicons?domain=fathom.video&sz=128" alt="Fathom" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
-<div class="logo-tile" title="Mobbin"><img src="https://www.google.com/s2/favicons?domain=mobbin.com&sz=128" alt="Mobbin" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
-<div class="logo-tile" title="Interactive Brokers"><img src="https://www.google.com/s2/favicons?domain=interactivebrokers.com&sz=128" alt="Interactive Brokers" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Xero"><img src="https://www.google.com/s2/favicons?domain=xero.com&sz=128" alt="Xero" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Amplitude"><img src="https://www.google.com/s2/favicons?domain=amplitude.com&sz=128" alt="Amplitude" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="ChEMBL"><img src="https://www.google.com/s2/favicons?domain=ebi.ac.uk&sz=128" alt="ChEMBL" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
-<div class="logo-tile" title="Kiwi.com"><img src="https://www.google.com/s2/favicons?domain=kiwi.com&sz=128" alt="Kiwi.com" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Calendly"><img src="https://www.google.com/s2/favicons?domain=calendly.com&sz=128" alt="Calendly" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Wix"><img src="https://www.google.com/s2/favicons?domain=wix.com&sz=128" alt="Wix" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Descript"><img src="https://www.google.com/s2/favicons?domain=descript.com&sz=128" alt="Descript" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
@@ -622,7 +602,6 @@
 <div class="logo-tile" title="Mermaid Chart"><img src="https://www.google.com/s2/favicons?domain=mermaidchart.com&sz=128" alt="Mermaid Chart" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Wiley"><img src="https://www.google.com/s2/favicons?domain=wiley.com&sz=128" alt="Wiley" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="FactSet"><img src="https://www.google.com/s2/favicons?domain=factset.com&sz=128" alt="FactSet" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
-<div class="logo-tile" title="Anthropic"><img src="https://www.google.com/s2/favicons?domain=anthropic.com&sz=128" alt="Anthropic" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Mixpanel"><img src="https://www.google.com/s2/favicons?domain=mixpanel.com&sz=128" alt="Mixpanel" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Mailchimp"><img src="https://www.google.com/s2/favicons?domain=mailchimp.com&sz=128" alt="Mailchimp" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Lusha"><img src="https://www.google.com/s2/favicons?domain=lusha.com&sz=128" alt="Lusha" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
@@ -630,9 +609,6 @@
 <div class="logo-tile" title="Gong"><img src="https://www.google.com/s2/favicons?domain=gong.io&sz=128" alt="Gong" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="TikTok for Business"><img src="https://www.google.com/s2/favicons?domain=tiktok.com&sz=128" alt="TikTok for Business" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="SketchUp"><img src="https://www.google.com/s2/favicons?domain=sketchup.com&sz=128" alt="SketchUp" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
-<div class="logo-tile" title="lastminute.com"><img src="https://www.google.com/s2/favicons?domain=lastminute.com&sz=128" alt="lastminute.com" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
-<div class="logo-tile" title="Uber"><img src="https://www.google.com/s2/favicons?domain=uber.com&sz=128" alt="Uber" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
-<div class="logo-tile" title="Tripadvisor"><img src="https://www.google.com/s2/favicons?domain=tripadvisor.com&sz=128" alt="Tripadvisor" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="BioRender"><img src="https://www.google.com/s2/favicons?domain=biorender.com&sz=128" alt="BioRender" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="ServiceNow"><img src="https://www.google.com/s2/favicons?domain=servicenow.com&sz=128" alt="ServiceNow" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
 <div class="logo-tile" title="Alpha Vantage"><img src="https://www.google.com/s2/favicons?domain=alphavantage.co&sz=128" alt="Alpha Vantage" loading="lazy" onerror="this.parentElement.style.display='none'"></div>
@@ -662,7 +638,7 @@ document.getElementById('logo-more-btn').addEventListener('click',function(){
         <div class="faq-sidebar reveal">
           <div class="section-label">FAQ</div>
           <h2 class="section-title">Fragen,<br><em>beantwortet</em></h2>
-          <p class="section-sub">Ihre Frage ist nicht dabei? Schreiben Sie uns an vertrieb@jkb-software.com – wir antworten schnell.</p>
+          <p class="section-sub">Ihre Frage ist nicht dabei? Schreiben Sie uns an <a href="mailto:vertrieb@jkb-software.com" style="color:var(--accent)">vertrieb@jkb-software.com</a> – wir antworten schnell.</p>
           <button class="faq-toggle-all" id="faqToggleAll">
             <span id="faqToggleIcon">+</span> Alle öffnen</button>
         </div>
@@ -672,7 +648,7 @@ document.getElementById('logo-more-btn').addEventListener('click',function(){
               Was genau ist EDITH?
               <div class="faq-icon">+</div>
             </div>
-            <div class="faq-answer"><div class="faq-answer-inner">EDITH ist Claude, angepasst an Ihr Unternehmen: Wir verbinden die KI per Konnektoren und individueller Entwicklung mit MS365, Ihrem ERP-System und Ihren Wissensdatenbanken – damit sie mit Ihren echten Daten arbeitet.</div></div>
+            <div class="faq-answer"><div class="faq-answer-inner">EDITH ist unser Angebot rund um Claude, die KI von Anthropic – angepasst an Ihr Unternehmen: Wir verbinden die KI per Konnektoren und individueller Entwicklung mit MS365, Ihrem ERP-System und Ihren Wissensdatenbanken – damit sie mit Ihren echten Daten arbeitet.</div></div>
           </div>
           <div class="faq-item">
             <div class="faq-question" tabindex="0" role="button" aria-expanded="false">
@@ -686,14 +662,14 @@ document.getElementById('logo-more-btn').addEventListener('click',function(){
               Welche Systeme können angebunden werden?
               <div class="faq-icon">+</div>
             </div>
-            <div class="faq-answer"><div class="faq-answer-inner">Standardmäßig u. a. Microsoft 365 (Outlook, Teams, SharePoint), gängige ERP-Systeme, DATEV, Confluence und Notion. Fehlende Anbindungen entwickeln wir individuell per Code.</div></div>
+            <div class="faq-answer"><div class="faq-answer-inner">Über 1.100 Konnektoren stehen bereit – u. a. für Microsoft 365 (Outlook, Teams, SharePoint), gängige ERP- und CRM-Systeme, Confluence und Notion. Fehlende Anbindungen, etwa an DATEV oder Ihre eigene Software, entwickeln wir individuell per Code.</div></div>
           </div>
           <div class="faq-item">
             <div class="faq-question" tabindex="0" role="button" aria-expanded="false">
               Wie sicher sind unsere Daten?
               <div class="faq-icon">+</div>
             </div>
-            <div class="faq-answer"><div class="faq-answer-inner">Alle Daten werden verschlüsselt übertragen und DSGVO-konform verarbeitet. Zugriffe sind rollenbasiert geregelt und vollständig protokolliert. Auf Wunsch sind EU-Hosting- oder On-Premise-Optionen möglich.</div></div>
+            <div class="faq-answer"><div class="faq-answer-inner">Alle Daten werden verschlüsselt übertragen und DSGVO-konform verarbeitet. Zugriffe sind rollenbasiert geregelt und vollständig protokolliert. Auf Wunsch erfolgt die Verarbeitung über Rechenzentren in der EU.</div></div>
           </div>
           <div class="faq-item">
             <div class="faq-question" tabindex="0" role="button" aria-expanded="false">
@@ -739,51 +715,35 @@ document.getElementById('logo-more-btn').addEventListener('click',function(){
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="#" class="nav-logo">ED<span style="color:var(--accent-light)">ITH</span></a>
-          <p class="footer-brand-desc">EDITH von JKB Software: Claude, maßgeschneidert für Ihr Unternehmen – mit Konnektoren zu MS365, ERP und Ihren Wissensdatenbanken.</p>
-          <div class="footer-socials">
-            <a href="#" class="social-btn" aria-label="Twitter / X">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            </a>
-            <a href="#" class="social-btn" aria-label="LinkedIn">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            </a>
-            <a href="#" class="social-btn" aria-label="YouTube">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-            </a>
-            <a href="#" class="social-btn" aria-label="TikTok">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
-            </a>
-          </div>
+          <a href="/edith.html" class="nav-logo">ED<span style="color:var(--accent-light)">ITH</span></a>
+          <p class="footer-brand-desc">EDITH von JKB Software: Claude, maßgeschneidert für Ihr Unternehmen – mit Konnektoren zu Microsoft 365, ERP und Ihren Wissensdatenbanken.</p>
         </div>
         <div>
-          <div class="footer-col-label">Produkt</div>
+          <div class="footer-col-label">EDITH</div>
           <div class="footer-links">
+            <a href="#screens">Anwendungen</a>
             <a href="#features">Leistungen</a>
-            <a href="#screens">Mobile App</a>
-            
+            <a href="#einsatz">Einsatzbereiche</a>
             <a href="#integrations">Integrationen</a>
-            <a href="#">Kontakt</a>
+            <a href="#faq">FAQ</a>
           </div>
         </div>
         <div>
           <div class="footer-col-label">Unternehmen</div>
           <div class="footer-links">
-            <a href="#">Über uns</a>
-            <a href="#">Blog</a>
-            <a href="#">Karriere</a>
-            <a href="#">Referenzen</a>
-            <a href="#">Startseite</a>
+            <a href="/">Startseite</a>
+            <a href="/about">Über uns</a>
+            <a href="/case-study">Referenzen</a>
+            <a href="/blog">Blog</a>
+            <a href="/careers">Karriere</a>
           </div>
         </div>
         <div>
-          <div class="footer-col-label">Support</div>
+          <div class="footer-col-label">Kontakt</div>
           <div class="footer-links">
-            <a href="#">Kontakt</a>
-            <a href="#">Über uns</a>
-            <a href="#">Datenschutz</a>
-            <a href="#">Kontakt</a>
-            <a href="#">Blog</a>
+            <a href="/contact">Kontaktformular</a>
+            <a href="mailto:vertrieb@jkb-software.com">vertrieb@jkb-software.com</a>
+            <a href="tel:+4917621407981">+49 176 21407981</a>
           </div>
         </div>
       </div>
@@ -792,19 +752,14 @@ document.getElementById('logo-more-btn').addEventListener('click',function(){
           © 2026 JKB Software. Design by <a rel="nofollow" href="https://templatemo.com" target="_blank">TemplateMo</a>
         </div>
         <div class="footer-legal">
-          <a href="#">Datenschutz</a>
-          <a href="#">AGB</a>
-          <a href="#">Impressum</a>
+          <a href="/privacy-policy">Datenschutz</a>
+          <a href="/term-and-condition">AGB</a>
+          <a href="/impressum">Impressum</a>
         </div>
       </div>
     </div>
   </footer>
 
   <script src="/edith-assets/templatemo-622-clearwave.js"></script>
-<footer style="text-align:center;padding:32px 16px;font-size:14px;opacity:.7">
-<a href="/impressum" style="color:inherit;margin:0 10px">Impressum</a>|
-<a href="/privacy-policy" style="color:inherit;margin:0 10px">Datenschutz</a>|
-<a href="/term-and-condition" style="color:inherit;margin:0 10px">AGB</a>
-</footer>
 </body>
 </html>

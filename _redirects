@@ -3,3 +3,9 @@
 # Alte Produkt-URLs auf neue Seiten
 /jkb-grounds.html /products/jkb-grounds.html 301
 /products /pricing 301
+
+# Template-Seiten ohne eigenen Inhalt
+/integrations /edith.html#integrations 301!
+/integrations/ /edith.html#integrations 301!
+/elements / 301!
+/elements/ / 301!
